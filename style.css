@@ -1,0 +1,16 @@
+@charset "utf-8";
+
+body {
+  background: rgb(123, 218, 34);
+  color:rgb(138, 171, 208)
+}
+h1{
+    color:aqua;
+}
+p{
+    color: rgb(184, 46, 46);
+    font-size: 30px;
+    text-align: center;
+    border-bottom: 1px solid rgb(184, 46, 46);
+}
+
